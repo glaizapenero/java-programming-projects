@@ -1,0 +1,17 @@
+-----------------------------------------
+	TEMPERATURE TRACKER REPORT
+-----------------------------------------
+Day 1: 32.3°C -> Hot
+Day 2: 34.5°C -> Hot
+Day 3: 37.0°C -> Very Hot
+Day 4: 38.0°C -> Very Hot
+-----------------------------------------
+	STATISTICAL RESULTS
+-----------------------------------------
+Highest Temperature : 38.00°C
+Lowest Temperature  : 32.30°C
+Average Temperature : 35.45°C
+
+-----------------------------------------
+	END OF REPORT
+-----------------------------------------
